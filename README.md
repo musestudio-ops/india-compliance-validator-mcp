@@ -41,3 +41,9 @@ Registry name: `io.github.musestudio-ops/india-compliance-validator-mcp` (see `s
 ## License
 
 MIT — see `LICENSE`.
+
+## Try it on Glama
+
+[![musestudio-ops/india-compliance-validator-mcp MCP server](https://glama.ai/mcp/servers/musestudio-ops/india-compliance-validator-mcp/badges/score.svg)](https://glama.ai/mcp/servers/musestudio-ops/india-compliance-validator-mcp)
+
+Listed on Glama: [India Compliance Validator](https://glama.ai/mcp/servers/musestudio-ops/india-compliance-validator-mcp) — browse the 7 tools and quality score there, or test the server online with the MCP Inspector before installing.
